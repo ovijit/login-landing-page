@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+}
+
+.left-section {
+  width: 50%;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left-section h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 0 0 20px;
+  max-width: 600px;
+}
+
+.left-section p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.features {
+  margin-top: 30px;
+}
+
+.features p {
+  font-size: 18px;
+}
+
+.right-section {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+}
+
+.password-box input {
+  flex: 1;
+}
+
+.password-box button {
+  height: 48px;
+  padding: 0 14px;
+  border: none;
+  background: #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+}
+
+.message {
+  margin-top: 18px;
+  color: #2563eb;
+  font-weight: bold;
+  text-align: center;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 25px;
+  color: #666;
+}
+
+.signup-text span {
+  color: #2563eb;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 800px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .left-section,
+  .right-section {
+    width: 100%;
+  }
+
+  .left-section {
+    padding: 50px 30px;
+    text-align: center;
+  }
+
+  .left-section h1 {
+    font-size: 36px;
+  }
+
+  .right-section {
+    padding: 30px;
+  }
+}
